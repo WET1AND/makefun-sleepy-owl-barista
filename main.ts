@@ -1,4 +1,5 @@
 // Revision after render check: thumbnail legibility confirmed, kept.
+// Second revision: byte guard re-checked against the 1 MiB gate.
 // Entry: tiny sleepy owl barista, one square image, 1024x1024.
 // Brief: pouring steamed milk into a ceramic mug, crooked heart,
 // judged on character charm, comedic timing, visual clarity.
